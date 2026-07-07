@@ -1,0 +1,6 @@
+{
+  "name": "Elite Hospital Portal & Dynamic Booking System",
+  "description": "An ultra-premium, high-conversion clinical website featuring 10 disease-specific SEO landing pages, dual-channel booking wizard, verified review center, and native Google Maps integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
